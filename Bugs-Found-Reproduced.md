@@ -1,0 +1,1 @@
+1. Verified ext2 rename is not atomic (Aug 3 2017).
