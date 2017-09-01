@@ -1,1 +1,2 @@
 1. [[RFC] Multi-device dm-log-writes](http://www.spinics.net/lists/linux-fsdevel/msg115373.html)
+2. [[PATCH v2] xfs: fix incorrect log_flushed on fsync](http://www.spinics.net/lists/linux-fsdevel/msg115335.html) - this is a great example of a subtle crash consistency bug. 
