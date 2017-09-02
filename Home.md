@@ -1,4 +1,5 @@
 ## To-do list
-1. Investigate bugs that occur during crash recovery of journal/fsck
-1. Produce a state with a bug!
-1. Generate useful bug reports! 
+1. Implement checkpoints
+1. Implement CrashMonkey using device-wrapper
+1. Test xfs and other file systems
+1. Extend CrashMonkey to run on multiple devices
